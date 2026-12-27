@@ -282,7 +282,6 @@ automated_assessment/
 ---
 
 ## Authors
-
-Nikhil Chaudhary · Ashutosh Ranjan · Pankaj · Nikhil Kumar · Aryan Sachan · Bhupathi SaiCharan
+Bhupathi SaiCharan · Nikhil Chaudhary · Ashutosh Ranjan · Pankaj · Nikhil Kumar · Aryan Sachan 
 
 *Computer Science & Engineering, Faculty of Technology, University of Delhi*
